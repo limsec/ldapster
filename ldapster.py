@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-PROJECT LDAPSTER prototype stable 4
+PROJECT LDAPSTER v0.1 stable4
 TODO: early check for LDAP port accessibility.
 TODO: github documentation.
 TODO: credits and references.
