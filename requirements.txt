@@ -1,0 +1,12 @@
+# LDAPster - Python Dependencies
+# =================================
+
+# Core LDAP library (required)
+ldap3==2.9.1
+
+# Optional: Filter obfuscation library
+# Falls back to hardcoded OID if unavailable
+# ldapx
+
+# Note: tcpdump and iproute2 must be installed at system level
+# Not pip-installable
