@@ -9,6 +9,8 @@ TLDR
 Uses known obfuscation techniques on LDAP client operations in effort to evade in-transit plain-text detection.
 Create a test-shadow user object in target AD and use a credential with write access to the description attribute. 
 
+**AI disclosure**: This script was vibe coded working with the Proton Lumo model via chat sessions.
+
 PROJECT OVERVIEW
 ----------------
 **ĽDAPSTER** is an Active Directory LDAP obfuscation tool used to test bypassing
